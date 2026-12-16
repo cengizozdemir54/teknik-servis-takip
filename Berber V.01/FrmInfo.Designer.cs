@@ -40,7 +40,7 @@
             this.labelControl1.Name = "labelControl1";
             this.labelControl1.Size = new System.Drawing.Size(171, 76);
             this.labelControl1.TabIndex = 0;
-            this.labelControl1.Text = "FC Yazılım\r\n\r\nFlow Check Software\r\n\r\n";
+            this.labelControl1.Text = "Cengiz ÖZDEMİR\r\n\r\nFlow Check Software\r\n\r\n";
             // 
             // labelControl2
             // 
